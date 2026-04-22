@@ -1,0 +1,42 @@
+body:has(.elementor-menu-toggle[aria-expanded="true"]) .header-wrapper {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  overflow: visible;
+}
+
+.elementor-nav-menu--dropdown {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(121deg, #943717 71%, #C86717 100%);
+  z-index: 998;
+}
+
+.elementor-nav-menu--dropdown .elementor-nav-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+body:has(.elementor-menu-toggle[aria-expanded="true"]) {
+  overflow: hidden;
+}
+
+.elementor-menu-toggle {
+  position: relative;
+  z-index: 9999;
+}
